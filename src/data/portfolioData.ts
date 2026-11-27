@@ -81,18 +81,18 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'project-revenant',
     title: 'Project Revenant',
-    subtitle: 'Autonomous Endpoint Defense & Self-Healing Cryptographic Recovery',
+    subtitle: 'Co-Engineer • Autonomous Endpoint Defense & Self-Healing Cryptographic Recovery',
     category: 'Cybersecurity',
     featured: true,
-    badge: 'Flagship Security Platform',
+    badge: 'Flagship Security • Co-Engineer',
     year: '2026',
     accent: 'emerald',
     summary:
-      'Enterprise-grade AI intrusion detection and self-healing cryptographic file-recovery platform engineered for Windows endpoints. Combines a native C#/.NET monitoring agent, an ONNX Runtime behavioral ML detector, an immutable backup vault, and a real-time React 19 SOC dashboard.',
+      'Co-engineered an enterprise-grade AI intrusion detection and self-healing cryptographic file-recovery platform for Windows endpoints. Combines a native C#/.NET monitoring agent, an ONNX Runtime behavioral ML detector, an immutable backup vault, and a real-time React 19 SOC dashboard.',
     highlights: [
-      'Engineered a multi-service security architecture spanning a C#/.NET Windows endpoint agent, Python FastAPI telemetry backend, and React 19 SOC dashboard.',
+      'Co-engineered a multi-service security architecture spanning a C#/.NET Windows endpoint agent, Python FastAPI telemetry backend, and React 19 SOC dashboard.',
       'Integrated ONNX Runtime machine-learning inference to score suspicious file-system and entropy anomalies in real time over WebSockets.',
-      'Built an isolated cryptographic recovery vault and a safety-locked benign ransomware simulator (SANDBOX=1 guard) for verifiable end-to-end defense testing.',
+      'Co-developed an isolated cryptographic recovery vault and a safety-locked benign ransomware simulator (SANDBOX=1 guard) for verifiable end-to-end defense testing.',
       'Backed telemetry and audit trails with SQLAlchemy, Alembic migrations, and async SQLite/PostgreSQL persistence.',
     ],
     architecture: [
