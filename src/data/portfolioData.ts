@@ -36,7 +36,7 @@ export const PROFILE = {
   github: 'https://github.com/H0NDA99',
   linkedin: 'https://www.linkedin.com/in/mohannad-shady-6a3921365',
   cvUrl: '/Mohannad_Shady_CV.pdf',
-  status: 'Open to Cybersecurity & Software Engineering Internships',
+  status: 'Available for Freelance Web Development & Engineering Internships',
   university: {
     name: 'Misr International University (MIU)',
     degree: 'B.Sc. in Computer Science — Major: Cybersecurity',
