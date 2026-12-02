@@ -12,8 +12,8 @@ export const EducationSection: React.FC = () => {
     >
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <div className="space-y-2.5 mb-12">
-          <div className="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 font-semibold">
-            03 // Academic &amp; Research Focus
+          <div className="font-mono text-xs uppercase tracking-widest text-emerald-700 dark:text-emerald-400 font-semibold">
+            04 // Academic &amp; Research Focus
           </div>
           <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">
             Education &amp; Cybersecurity Path
@@ -95,7 +95,7 @@ export const EducationSection: React.FC = () => {
                 className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-obsidian-900/80 p-5 space-y-2 hover:border-emerald-500/40 transition-colors"
               >
                 <div className="flex items-center gap-2.5">
-                  <ShieldCheck className="w-4.5 h-4.5 text-emerald-500 shrink-0" />
+                  <ShieldCheck className="w-[18px] h-[18px] text-emerald-700 dark:text-emerald-400 shrink-0" aria-hidden="true" />
                   <h4 className="font-display font-bold text-base text-slate-900 dark:text-white">
                     {area.title}
                   </h4>

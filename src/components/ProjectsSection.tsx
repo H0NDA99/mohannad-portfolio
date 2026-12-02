@@ -105,7 +105,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div className="space-y-2.5">
-            <div className="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 font-semibold">
+            <div className="font-mono text-xs uppercase tracking-widest text-emerald-700 dark:text-emerald-400 font-semibold">
               01 // Selected Engineering Work
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">
@@ -120,17 +120,19 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
         </div>
 
         {/* Category Filter Pills */}
-        <div className="flex flex-wrap gap-2 mb-10">
+        <div className="flex flex-wrap gap-2 mb-10" role="group" aria-label="Filter projects by category">
           {CATEGORIES.map((cat) => {
             const active = selectedCategory === cat;
             return (
               <button
                 key={cat}
+                type="button"
+                aria-pressed={active}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all border ${
+                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
                   active
                     ? 'bg-emerald-500 text-obsidian-950 border-emerald-500 font-semibold shadow-sm shadow-emerald-500/25'
-                    : 'bg-white dark:bg-obsidian-900/70 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-emerald-500/40'
+                    : 'bg-white dark:bg-obsidian-900/70 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-emerald-500/40'
                 }`}
               >
                 {cat}

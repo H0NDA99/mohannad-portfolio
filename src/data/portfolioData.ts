@@ -35,6 +35,7 @@ export const PROFILE = {
   phone: '+20 100 139 5339',
   github: 'https://github.com/H0NDA99',
   linkedin: 'https://www.linkedin.com/in/mohannad-shady-6a3921365',
+  siteUrl: 'https://mohannadshady.me',
   cvUrl: '/Mohannad_Shady_CV.pdf',
   status: 'Available for Freelance Web Development & Engineering Internships',
   university: {
@@ -279,6 +280,57 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'Sector', value: 'FitTech' },
     ],
     tags: ['Market Research', 'Financial Modeling', 'Growth Strategy', 'Presentation'],
+  },
+];
+
+export interface ServiceOffering {
+  id: string;
+  title: string;
+  turnaround: string;
+  summary: string;
+  deliverables: string[];
+  ctaSubject: string;
+}
+
+export const SERVICES: ServiceOffering[] = [
+  {
+    id: 'landing-pages',
+    title: 'High-Converting Landing Pages',
+    turnaround: '3–5 Days',
+    summary:
+      'Fast, responsive React & Tailwind CSS landing pages built for startups, SaaS launches, and local businesses—engineered for mobile speed, clean SEO, and crisp motion.',
+    deliverables: [
+      'Responsive desktop & mobile layout (React + Tailwind CSS)',
+      'On-page SEO, OpenGraph cards, and WCAG AA accessibility',
+      'Clean source code + deployment setup (Vercel / GitHub Pages)',
+    ],
+    ctaSubject: 'Freelance Inquiry: Landing Page Project',
+  },
+  {
+    id: 'fullstack-ai',
+    title: 'Full-Stack Web Apps & AI Tools',
+    turnaround: '1–3 Weeks',
+    summary:
+      'End-to-end TypeScript/React frontends connected to FastAPI or Node.js backends, real-time WebSockets, databases, and OpenAI/Gemini or local ONNX AI pipelines.',
+    deliverables: [
+      'Interactive React + TypeScript dashboard & API integration',
+      'FastAPI / Express backend with SQL persistence & auth',
+      'Documented architecture and production build handoff',
+    ],
+    ctaSubject: 'Freelance Inquiry: Full-Stack / AI Web App',
+  },
+  {
+    id: 'security-systems',
+    title: 'Security Audits & Desktop Tooling',
+    turnaround: 'Scoped per Project',
+    summary:
+      'Practical security hardening, frontend/backend code reviews, and native Windows desktop utilities built in C#/.NET, Python (PySide6/Qt6), or Electron.',
+    deliverables: [
+      'Actionable vulnerability & code-quality review report',
+      'Remediation patches for auth, input validation & headers',
+      'Native desktop or CLI automation tools tailored to workflow',
+    ],
+    ctaSubject: 'Inquiry: Security Review or Desktop Tool',
   },
 ];
 

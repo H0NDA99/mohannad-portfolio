@@ -17,8 +17,8 @@ export const SkillsSection: React.FC = () => {
     >
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <div className="space-y-2.5 mb-12">
-          <div className="font-mono text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 font-semibold">
-            02 // Technical Arsenal
+          <div className="font-mono text-xs uppercase tracking-widest text-emerald-700 dark:text-emerald-400 font-semibold">
+            03 // Technical Arsenal
           </div>
           <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">
             Skills &amp; Technologies
